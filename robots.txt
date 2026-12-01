@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://masterspycolin007.github.io/niko-voice/sitemap.xml
